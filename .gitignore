@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.local.json
+# Contains API key and optional credentials — keep off source control.
+BPDeliveryHUD/appsettings.json
